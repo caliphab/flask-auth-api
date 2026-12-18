@@ -95,7 +95,7 @@ flask-app-api/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/caliphab/flask-auth-api
 ```
 
 Navigate into the project directory:
