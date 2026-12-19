@@ -1,16 +1,15 @@
 # Flask User Authentication API
 
-A RESTful user authentication API built with Flask and Python. It provides secure user registration, email verification, JWT-based authentication, password management, session management and profile management.
+A RESTful user authentication API built with Python(Flask). It provides secure user registration, email verification, JWT-based authentication, password management, session management and profile management.
 
 ## Features
 
 ### Authentication
 - User registration and login.
 - Password hashing and verification.
-- Email verification.
+- Account email verification.
 - Resend email verification.
-- Forgot password and password reset.
-- Change password.
+- Change password and forgotten password reset.
 - JWT access and refresh tokens.
 - Secure HTTP-only authentication cookies.
 - CSRF protection.
@@ -42,7 +41,7 @@ A RESTful user authentication API built with Flask and Python. It provides secur
 
 ## Technologies
 
-- Python 3.14
+- Python
 - Flask
 - Flask-JWT-Extended
 - Flask-SQLAlchemy
@@ -201,7 +200,6 @@ Follow the interactive prompts to provide:
 - Username
 - Email address
 - Password
-- Password confirmation
 
 The password is entered securely through the terminal.
 
@@ -274,21 +272,14 @@ This application uses JWT authentication with cookie-based token storage.
 
 ### JWT Cookies
 
-- Access tokens are stored in HTTP-only cookies.
-- Refresh tokens are stored in HTTP-only cookies.
 - CSRF protection is enabled.
 - Production cookies are configured to use secure transport.
+- Access and Refresh tokens are stored in HTTP-only cookies.
 - Access tokens and refresh tokens have separate expiration periods.
-
-### Password Security
-
-Passwords are hashed using Werkzeug's password-hashing utilities rather than stored as plain text.
-
-Verification and password-reset tokens are stored as SHA-256 hashes.
 
 ### Session Security
 
-Authenticated sessions are tracked in the database.
+Authenticated sessions are backed in the database.
 
 The application validates:
 - Token revocation.
@@ -338,7 +329,3 @@ Contributions, suggestions and improvements are welcome.
 3. Make your changes.
 4. Test your changes.
 5. Submit a pull request.
-
-## License
-
-Choose and add an appropriate open-source license before distributing this project publicly.
