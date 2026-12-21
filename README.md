@@ -91,6 +91,11 @@ flask-auth-api/
 ├── create_admin.py
 ├── main.py
 ├── requirements.txt
+├── README.md
+├── gunicorn.conf.py
+├── Procfile
+├── main.py
+├── requirements.txt
 └── README.md
 ```
 
@@ -314,9 +319,9 @@ The application also enables secure session and JWT cookies in production.
 Additional production considerations:
 
 - Use HTTPS.
-- Configure a production WSGI server.
-- Use a production database such as PostgreSQL when appropriate.
-- Configure persistent shared rate-limit storage, such as Redis.
+- Run the application with Gunicorn.
+- Use a production database such as MySQL.
+- Configure Redis for shared rate-limit storage.
 - Restrict CORS to trusted frontend origins.
 - Keep all credentials in secure environment variables.
 - Configure reliable email delivery.
