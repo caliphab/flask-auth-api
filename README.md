@@ -52,11 +52,16 @@ A RESTful user authentication API built with Python(Flask). It provides secure u
 - Flask-Login
 - Cloudinary
 - SQLite (default database)
+- PyMySQL
+- MySQL
+- Redis
+- Gunicorn
+- Render
 
 ## Project Structure
 
 ```text
-flask-app-api/
+flask-auth-api/
 │
 ├── app/
 │   ├── models/
@@ -158,7 +163,6 @@ Required configuration includes:
 | `MAIL_PASSWORD` | SMTP password |
 | `MAIL_DEFAULT_SENDER` | Default email sender |
 | `FRONTEND_URL` | Frontend application URL |
-| `API_URL` | Backend API URL |
 | `CLOUDINARY_CLOUD_NAME` | Cloudinary cloud name |
 | `CLOUDINARY_API_KEY` | Cloudinary API key |
 | `CLOUDINARY_API_SECRET` | Cloudinary API secret |
@@ -184,7 +188,7 @@ flask --app main db migrate -m "Describe your changes"
 Apply the generated migration:
 
 ```bash
-flask --app main db upgrade
+flask --app main:app db upgrade
 ```
 
 ### 6. Create an administrator account
