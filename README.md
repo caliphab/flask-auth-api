@@ -51,12 +51,12 @@ A RESTful user authentication API built with Python(Flask). It provides secure u
 - Flask-CORS
 - Flask-Login
 - Cloudinary
-- SQLite (default database)
+- SQLite (local development database)
+- MySQL (production database)
 - PyMySQL
-- MySQL
-- Redis
+- Redis (rate-limit storage)
 - Gunicorn
-- Render
+- Render (deployment platform)
 
 ## Project Structure
 
