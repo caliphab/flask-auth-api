@@ -71,10 +71,6 @@ class Configurations:
         "FRONTEND_URL",
         "http://localhost:5500"
     )
-    API_URL = os.getenv(
-        "API_URL",
-        "http://localhost:5000"
-    )
 
     # Cloudinary
     CLOUDINARY_CLOUD_NAME = os.getenv("CLOUDINARY_CLOUD_NAME")
@@ -110,3 +106,11 @@ class Production(Configurations):
 
     SESSION_COOKIE_SECURE = True
     JWT_COOKIE_SECURE = True
+
+    # MySQL TLS security
+    SQLALCHEMY_ENGINE_OPTIONS = {
+        "connect_args": {
+            "ssl_verify_cert": True,
+            "ssl_verify_identity": True,
+        }
+    }

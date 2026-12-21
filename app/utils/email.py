@@ -45,7 +45,7 @@ def send_verification_email(user):
     db.session.commit()
 
     verification_url = (
-        f"{current_app.config['API_URL']}/api/auth/verify-email?"
+        f"{current_app.config['FRONTEND_URL']}/verify-email?"
         f"{urlencode({'token': token})}"
     )
 
