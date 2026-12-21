@@ -100,7 +100,7 @@ git clone https://github.com/caliphab/flask-auth-api
 Navigate into the project directory:
 
 ```bash
-cd flask-app-api
+cd flask-auth-api
 ```
 
 ### 2. Create a virtual environment
